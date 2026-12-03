@@ -1,0 +1,7 @@
+{
+  "_comment": "Copy to env/dev.json or env/prod.json (git-ignored) and run: flutter run --flavor dev --dart-define-from-file=env/dev.json. No secrets: Castro's Test only reads public static files.",
+  "APP_FLAVOR": "dev",
+  "CHECK_SITE_URL": "https://castros-check-dev.web.app",
+  "UPDATE_CHECK_ENABLED": "true",
+  "NETWORK_TIMEOUT_MS": "3000"
+}
