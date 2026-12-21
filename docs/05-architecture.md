@@ -63,7 +63,7 @@ flowchart TB
 | Camera preview, torch, focus | `camera` | Preview use case only; no capture |
 | QR scan (pairing) | `mobile_scanner` | Bundled model, works offline |
 | QR render | `qr_flutter` | Alphanumeric mode, ECC M |
-| Deflate | `archive` | Raw deflate (no zlib header), level 9 |
+| Deflate | — (`dart:io` inside `castros_contracts`) | Raw deflate (no zlib header), level 9; the whole CT1 codec lives in `castros_contracts` ([ADR-0011](https://github.com/castros-labs/castros-hub/blob/main/docs/adr/0011-shared-dart-packages.md)) |
 | Audio tone / playback | `just_audio` | Earpiece routing through a platform channel (`AudioManager`) |
 | Microphone | `record` | Writes to the temp dir only |
 | Sensors | `sensors_plus` | Accelerometer, gyroscope; proximity and light via platform channel |
