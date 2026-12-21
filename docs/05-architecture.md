@@ -96,10 +96,10 @@ castros-test/
 ├── lib/
 │   ├── main.dart                     # flavor + dart-defines
 │   ├── domain/                       # pure Dart, 100% unit-tested
-│   │   ├── catalog/                  # generated models + validator
+│   │   ├── catalog/                  # validator; models from package castros_contracts (ADR-0011)
 │   │   ├── session/                  # SessionEngine, plan, summary
 │   │   ├── report/                   # ReportBuilder, note cleaning, limits
-│   │   ├── codec/                    # Ct1Encoder, Base45, CRC-32
+│   │   ├── codec/                    # thin wrapper over the CT1 codec in castros_contracts
 │   │   └── pairing/                  # CTP1 parser
 │   ├── application/                  # SessionController, UpdateChecker, CleanupService
 │   ├── infrastructure/
@@ -113,7 +113,7 @@ castros-test/
 ├── android/                          # Kotlin channels, manifest, signing config (key.properties is git-ignored)
 ├── assets/catalog/catalog-baseline.json   # replaced by release.yml
 ├── test/                             # unit + widget + golden
-│   └── vectors/                      # loads castros-hub contracts (git submodule or CI checkout)
+│   └── vectors/                      # loads castros-hub contracts (CI checkout)
 ├── integration_test/                 # emulator: session, cleanup, resume
 ├── tool/                             # check_manifest.dart, check_forbidden_deps.dart
 ├── docs/
