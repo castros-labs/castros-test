@@ -14,7 +14,7 @@ Castro's Test is an Android APK. iPhones and iPads cannot install it without a p
 | Platforms | `android` | `webMobile`, `webLaptop` |
 | Session engine | Dart | TypeScript port, same vectors (`test-session.json`) |
 | Runners | Flutter plugins + platform channels | Web APIs ([test-runners.md](test-runners.md#check-web-runners)) |
-| QR | `archive` (deflate) + Base45 + CRC-32, `qr_flutter` | `fflate` + Base45 + CRC-32, `qrcode` (SVG) |
+| QR | CT1 codec from `castros_contracts` (`dart:io` deflate + Base45 + CRC-32), `qr_flutter` | `fflate` + Base45 + CRC-32, `qrcode` (SVG) |
 | Pairing (mandatory) | Camera scan (`mobile_scanner`) or typed code | Camera/webcam scan (`BarcodeDetector` where available, otherwise a small JS decoder) or typed code |
 | Cancellation | Reason + cancellation QR | Same |
 | Cleanup | Deletes temp files, offers uninstall | Nothing persisted except the service worker cache and the theme preference; recordings live in memory only |

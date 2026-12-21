@@ -31,7 +31,7 @@ Global architecture, the CT1 QR contract, the catalog schema, the publication pi
 
 ## Tech stack
 
-Flutter 3 · Riverpod · go_router · permission_handler · camera · mobile_scanner · qr_flutter · archive · sensors_plus · nfc_manager · wifi_scan · flutter_blue_plus · local_auth · Kotlin platform channels (battery, audio routing, volume keys, sensors).
+Flutter 3 · Riverpod · go_router · permission_handler · camera · mobile_scanner · qr_flutter · castros_contracts (CT1 codec, CTP1) · sensors_plus · nfc_manager · wifi_scan · flutter_blue_plus · local_auth · Kotlin platform channels (battery, audio routing, volume keys, sensors).
 
 ## Install on a device
 
