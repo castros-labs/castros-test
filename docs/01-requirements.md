@@ -222,7 +222,7 @@
 
 | RF | Descrição | Critérios de aceitação |
 |---|---|---|
-| **RF-TEST-71** | **Painel "Hoje" do módulo Test no Hub**: sessões de teste abertas (com a idade), importadas e canceladas no mês (com os motivos), **5 testes que mais falham** nos últimos 90 dias por categoria, versão publicada do catálogo e se o rascunho tem alterações por publicar, versão e SHA-256 do APK. Segue as regras comuns RF-HUB-42/43 ([castros-hub 08-daily-dashboards](https://github.com/castros-labs/castros-hub/blob/main/docs/08-daily-dashboards.md)). | • Os contadores vêm de `testCatalog/stats/{mês}`, atualizados em cada importação.<br>• Uma sessão aberta há mais de 24 h aparece em "Atenção". |
+| **RF-TEST-71** | **Painel "Hoje" do módulo Test no Hub**: sessões de teste abertas (com a idade), importadas e canceladas no mês (com os motivos), **5 testes que mais falham** nos últimos 90 dias por categoria, versão publicada do catálogo e se o rascunho tem alterações por publicar, versão e SHA-256 do APK. Segue as regras comuns RF-HUB-42/43 ([castros-hub 08-daily-dashboards](https://github.com/castros-labs/castros-hub/blob/main/docs/08-daily-dashboards.md)). | • Os contadores vêm de `testCatalog/stats/months/{mês}`, atualizados em cada importação.<br>• Uma sessão aberta há mais de 24 h aparece em "Atenção". |
 | **RF-TEST-72** | **Sem dashboard na app Castro's Test**, por desenho: a app corre em equipamentos de clientes e não guarda nada entre sessões; o ecrã inicial é o emparelhamento + perfil. | • Nenhuma estatística é guardada no equipamento (teste instrumentado). |
 
 ## E6 — Privacidade
